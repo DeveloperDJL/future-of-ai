@@ -1,0 +1,1473 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KK Security & Projects | Professional Security Solutions</title>
+<meta name="description" content="KK Security & Projects provides professional security, site protection and project solutions in South Africa.">
+<meta name="keywords" content="KK Security & Projects, security services, security guarding, site security, project services South Africa">
+<meta name="author" content="KK Security & Projects">
+<meta name="robots" content="index, follow">
+
+<meta property="og:title" content="KK Security & Projects">
+<meta property="og:description" content="Protection. Projects. Trust. Professional security and project solutions.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #08172d;
+    --navy-light: #102846;
+    --navy-mid: #173452;
+    --gold: #d5a43b;
+    --gold-light: #f0c76d;
+    --white: #ffffff;
+    --muted: #697789;
+    --light: #f4f6f9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+html{
+    overflow-x: hidden;
+}
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #172438;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: rgba(8, 23, 45, .97);
+    padding: 12px 0;
+    box-shadow: 0 5px 25px rgba(0,0,0,.12);
+    transition: .3s;
+}
+
+.navbar.scrolled {
+    padding: 7px 0;
+    background: rgba(6, 19, 38, .99);
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-svg {
+    width: 57px;
+    height: 57px;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+
+.nav-logo-text {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 21px;
+    font-weight: 900;
+    line-height: 1;
+    color: #ffffff;
+    letter-spacing: .5px;
+}
+
+.nav-logo-text span {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin-top: 7px;
+}
+
+.navbar-nav .nav-link {
+    color: #e6edf6 !important;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 0 8px;
+    letter-spacing: .5px;
+    transition: .3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--gold) !important;
+}
+
+.navbar-toggler {
+    border-color: rgba(255,255,255,.4);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.btn-gold {
+    background: var(--gold);
+    border: 1px solid var(--gold);
+    color: var(--navy);
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: .5px;
+    padding: 14px 25px;
+    border-radius: 3px;
+    transition: .3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-gold:hover {
+    background: var(--gold-light);
+    border-color: var(--gold-light);
+    color: var(--navy);
+    transform: translateY(-3px);
+}
+
+.btn-outline-light {
+    border-radius: 3px;
+    padding: 13px 25px;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 760px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background:
+        linear-gradient(90deg, rgba(5,16,32,.97) 0%, rgba(5,16,32,.85) 48%, rgba(5,16,32,.35) 100%),
+        url('https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=2000&q=85') center/cover;
+    color: white;
+    padding: 150px 0 100px;
+}
+
+.hero-content {
+    max-width: 780px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.eyebrow:before {
+    content: "";
+    width: 35px;
+    height: 2px;
+    background: var(--gold);
+}
+
+.hero h1 {
+    font-size: clamp(50px, 7vw, 90px);
+    line-height: .96;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    color: #d8e0ea;
+    font-size: 15px;
+    line-height: 2;
+    max-width: 620px;
+    margin-bottom: 32px;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 45px;
+    border-left: 3px solid var(--gold);
+    padding-left: 15px;
+    color: #e5eaf1;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.hero-badge i {
+    color: var(--gold);
+    font-size: 25px;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 100px 0;
+}
+
+.section-title {
+    font-size: clamp(36px, 5vw, 54px);
+    line-height: 1;
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+.section-subtitle {
+    color: var(--muted);
+    line-height: 1.9;
+    max-width: 680px;
+    font-size: 14px;
+}
+
+.dark-section {
+    background: var(--navy);
+    color: white;
+}
+
+.dark-section .section-title {
+    color: white;
+}
+
+.dark-section .section-subtitle {
+    color: #b9c5d4;
+}
+
+/* ABOUT */
+
+.about-image {
+    height: 490px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.about-highlight {
+    background: var(--navy);
+    color: white;
+    padding: 25px;
+    margin: -75px 25px 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 4px solid var(--gold);
+}
+
+.about-highlight i {
+    color: var(--gold);
+    font-size: 40px;
+}
+
+.about-highlight h4 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.about-highlight p {
+    color: #c9d3df;
+    margin: 3px 0 0;
+    font-size: 12px;
+}
+
+.check-item {
+    display: flex;
+    gap: 12px;
+    margin: 17px 0;
+    align-items: flex-start;
+}
+
+.check-item i {
+    color: var(--gold);
+    font-size: 19px;
+}
+
+.check-item p {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* SERVICES */
+
+.service-card {
+    background: #102541;
+    border: 1px solid rgba(255,255,255,.08);
+    padding: 35px 28px;
+    height: 100%;
+    transition: .35s;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    width: 0;
+    background: var(--gold);
+    transition: .35s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    background: #173252;
+}
+
+.service-card:hover:after {
+    width: 100%;
+}
+
+.service-icon {
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    background: rgba(213,164,59,.12);
+    color: var(--gold);
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.service-card h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #b9c5d4;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.service-card a {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+/* IMAGE GALLERY */
+
+.image-card {
+    height: 330px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.image-card:hover img {
+    transform: scale(1.08);
+}
+
+.image-card:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(5,16,32,.9));
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    z-index: 2;
+    color: white;
+}
+
+.image-caption h3 {
+    font-size: 27px;
+    margin-bottom: 4px;
+}
+
+.image-caption p {
+    font-size: 12px;
+    color: #e1e6ec;
+    margin: 0;
+}
+
+/* INDUSTRIES */
+
+.sector {
+    padding: 27px 12px;
+    background: var(--light);
+    text-align: center;
+    height: 100%;
+    transition: .3s;
+}
+
+.sector:hover {
+    background: var(--navy);
+    color: white;
+    transform: translateY(-5px);
+}
+
+.sector i {
+    display: block;
+    font-size: 31px;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.sector h4 {
+    font-size: 19px;
+    margin: 0;
+}
+
+/* PROCESS */
+
+.process-number {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 55px;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+.process-card {
+    border-top: 2px solid #31445d;
+    padding-top: 25px;
+    height: 100%;
+}
+
+.process-card h3 {
+    font-size: 24px;
+}
+
+.process-card p {
+    color: #bdc8d5;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* CTA */
+
+.cta {
+    padding: 85px 0;
+    background:
+        linear-gradient(90deg, rgba(8,23,45,.97), rgba(8,23,45,.8)),
+        url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85') center/cover;
+    color: white;
+}
+
+.cta h2 {
+    font-size: clamp(36px, 5vw, 52px);
+}
+
+/* CONTACT */
+
+.contact-card {
+    padding: 35px;
+    background: white;
+    box-shadow: 0 10px 45px rgba(0,0,0,.08);
+    height: 100%;
+}
+
+.contact-info {
+    display: flex;
+    gap: 16px;
+    margin: 25px 0;
+}
+
+.contact-info i {
+    font-size: 24px;
+    color: var(--gold);
+}
+
+.contact-info h4 {
+    font-size: 19px;
+    margin: 0 0 5px;
+}
+
+.contact-info p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 13px;
+}
+
+.form-control {
+    padding: 14px;
+    border-radius: 2px;
+    border: 1px solid #dce2e9;
+    font-size: 13px;
+}
+
+.form-control:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 .2rem rgba(213,164,59,.15);
+}
+
+/* FOOTER */
+
+footer {
+    background: #061326;
+    color: white;
+    padding: 65px 0 20px;
+}
+
+footer p {
+    color: #9eacbd;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+footer h4 {
+    color: var(--gold);
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+footer a {
+    display: block;
+    color: #aeb9c8;
+    text-decoration: none;
+    margin: 12px 0;
+    font-size: 13px;
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.1);
+    margin-top: 40px;
+    padding-top: 20px;
+    color: #8796a8;
+    font-size: 12px;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 991px) {
+    .hero {
+        min-height: 680px;
+    }
+
+    .navbar-collapse {
+        padding: 20px 0;
+    }
+
+    .about-image {
+        height: 380px;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 10px 0;
+    }
+}
+
+@media(max-width: 576px) {
+    .section {
+        padding: 70px 0;
+    }
+
+    .hero {
+        min-height: 680px;
+        padding-top: 130px;
+    }
+
+    .hero h1 {
+        font-size: 54px;
+    }
+
+   .logo-svg {
+        width: 46px;
+        height: 46px;
+        
+    }
+
+    .nav-logo-text {
+        font-size: 22px;
+    }
+
+    .nav-logo-text span {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .about-highlight {
+        margin: -40px 12px 0;
+        padding: 20px;
+    }
+
+    .contact-card {
+        padding: 23px;
+    }
+
+    .image-card {
+        height: 290px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+    <div class="container">
+
+        <a class="nav-logo" href="#home" aria-label="KK Security and Projects home">
+
+            
+            <img class="logo-svg" src="pictures/logo.png" alt="KK SECURITY AND PROJECTS LOGO">
+
+            <div class="nav-logo-text">
+                KK SECURITY & PROJECTS
+                <!--span>PROTECTION • PROJECTS • TRUST</span-->
+            </div>
+
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">HOME</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">ABOUT US</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#services">SERVICES</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">PROJECTS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">CONTACT</a>
+                </li>
+
+                <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                    <a class="btn-gold" href="#contact">GET A QUOTE</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- ================= HERO ================= -->
+
+<header class="hero" id="home">
+    <div class="container">
+        <div class="hero-content reveal">
+
+            <div class="eyebrow">YOUR SAFETY. OUR PRIORITY.</div>
+
+            <h1>
+                SECURITY YOU CAN
+                <span>TRUST.</span>
+            </h1>
+
+            <p>
+                Welcome to KK Security & Projects. We are committed to
+                providing professional security solutions and dependable
+                project services. Our focus is on protecting people,
+                property and business operations through responsible
+                service delivery.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3">
+                <a href="#services" class="btn-gold">
+                    EXPLORE OUR SERVICES
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+
+                <a href="#contact" class="btn btn-outline-light">
+                    CONTACT OUR TEAM
+                </a>
+            </div>
+
+            <div class="hero-badge">
+                <i class="bi bi-shield-check"></i>
+                <div>
+                    <strong>PROFESSIONAL SERVICE</strong><br>
+                    <small>COMMITMENT. INTEGRITY. RELIABILITY.</small>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</header>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="section" id="about">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6 reveal">
+
+                <img class="about-image"
+                     src="https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1100&q=85"
+                     alt="Professional business team meeting"
+                     loading="lazy">
+
+                <div class="about-highlight">
+                    <i class="bi bi-shield-fill-check"></i>
+
+                    <div>
+                        <h4>YOUR TRUST MATTERS</h4>
+                        <p>Building confidence through professional service.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 reveal">
+
+                <div class="eyebrow">WHO WE ARE</div>
+
+                <h2 class="section-title">
+                    ABOUT KK SECURITY & PROJECTS
+                </h2>
+
+                <p class="section-subtitle">
+                    KK Security & Projects is focused on providing
+                    dependable security and project-related solutions
+                    to businesses, organisations and individuals.
+                </p>
+
+                <p class="section-subtitle">
+                    We understand the importance of protecting assets,
+                    maintaining safe environments and delivering
+                    services with professionalism. Our approach is
+                    built around accountability, communication and
+                    a commitment to quality.
+                </p>
+
+                <div class="check-item">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <p>Professional and responsible service delivery</p>
+                </div>
+
+                <div class="check-item">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <p>Solutions tailored to client requirements</p>
+                </div>
+
+                <div class="check-item">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <p>Commitment to safety and customer satisfaction</p>
+                </div>
+
+                <a href="#contact" class="btn-gold mt-3">
+                    WORK WITH US
+                </a>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section class="section dark-section" id="services">
+    <div class="container">
+
+        <div class="row mb-5">
+            <div class="col-lg-8 reveal">
+
+                <div class="eyebrow">WHAT WE DO</div>
+
+                <h2 class="section-title">OUR CORE SERVICES</h2>
+
+                <p class="section-subtitle">
+                    Practical solutions designed to support safer
+                    environments and successful project delivery.
+                </p>
+
+            </div>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-shield-lock"></i>
+                    </div>
+
+                    <h3>Security Guarding</h3>
+
+                    <p>
+                        Professional guarding solutions designed to
+                        help protect business premises, facilities
+                        and property.
+                    </p>
+
+                    <a href="#contact">ENQUIRE NOW <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-building-lock"></i>
+                    </div>
+
+                    <h3>Site Security</h3>
+
+                    <p>
+                        Security support for construction sites,
+                        commercial properties and other operational
+                        environments.
+                    </p>
+
+                    <a href="#contact">ENQUIRE NOW <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-person-badge"></i>
+                    </div>
+
+                    <h3>Access Control</h3>
+
+                    <p>
+                        Structured access management solutions to
+                        support authorised entry and safer premises.
+                    </p>
+
+                    <a href="#contact">ENQUIRE NOW <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-camera-video"></i>
+                    </div>
+
+                    <h3>Security Monitoring</h3>
+
+                    <p>
+                        Monitoring and security support solutions
+                        based on the needs of your premises and
+                        operations.
+                    </p>
+
+                    <a href="#contact">ENQUIRE NOW <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-cone-striped"></i>
+                    </div>
+
+                    <h3>Project Support</h3>
+
+                    <p>
+                        Project coordination and operational support
+                        services to assist with organised project
+                        execution.
+                    </p>
+
+                    <a href="#contact">ENQUIRE NOW <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="bi bi-briefcase"></i>
+                    </div>
+
+                    <h3>General Projects</h3>
+
+                    <p>
+                        Project-related services and solutions
+                        aligned with client specifications and
+                        agreed requirements.
+                    </p>
+
+                    <a href="#contact">ENQUIRE NOW <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= PROJECTS / GALLERY ================= -->
+
+<section class="section" id="projects">
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+
+            <div class="eyebrow">OUR WORK ENVIRONMENT</div>
+
+            <h2 class="section-title">
+                SECURITY & PROJECT SOLUTIONS
+            </h2>
+
+            <p class="section-subtitle mx-auto">
+                We aim to support different environments with dependable,
+                professional and carefully planned services.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="image-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=900&q=85"
+                        alt="Security professional"
+                        loading="lazy">
+
+                    <div class="image-caption">
+                        <h3>PREMISES SECURITY</h3>
+                        <p>Protecting business environments</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="image-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=85"
+                        alt="Construction project"
+                        loading="lazy">
+
+                    <div class="image-caption">
+                        <h3>PROJECT SUPPORT</h3>
+                        <p>Supporting project operations</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="image-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85"
+                        alt="Commercial building"
+                        loading="lazy">
+
+                    <div class="image-caption">
+                        <h3>COMMERCIAL SOLUTIONS</h3>
+                        <p>Services for business facilities</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= INDUSTRIES ================= -->
+
+<section class="section" style="background:#f4f6f9;">
+
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+
+            <div class="eyebrow">WHO WE SERVE</div>
+
+            <h2 class="section-title">INDUSTRIES WE SUPPORT</h2>
+
+            <p class="section-subtitle mx-auto">
+                Flexible service solutions for a range of operating
+                environments.
+            </p>
+
+        </div>
+
+        <div class="row g-3">
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="sector">
+                    <i class="bi bi-building"></i>
+                    <h4>Corporate</h4>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="sector">
+                    <i class="bi bi-houses"></i>
+                    <h4>Residential</h4>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="sector">
+                    <i class="bi bi-cone-striped"></i>
+                    <h4>Construction</h4>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="sector">
+                    <i class="bi bi-shop"></i>
+                    <h4>Retail</h4>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="sector">
+                    <i class="bi bi-box-seam"></i>
+                    <h4>Industrial</h4>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2 reveal">
+                <div class="sector">
+                    <i class="bi bi-calendar-event"></i>
+                    <h4>Events</h4>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+<!-- ================= CALL TO ACTION ================= -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <div class="row align-items-center g-4">
+
+            <div class="col-lg-8 reveal">
+
+                <div class="eyebrow">LET'S WORK TOGETHER</div>
+
+                <h2>
+                    LOOKING FOR RELIABLE SECURITY OR PROJECT SERVICES?
+                </h2>
+
+                <p class="text-white-50 mb-0">
+                    Get in touch with KK Security & Projects to discuss
+                    your requirements.
+                </p>
+
+            </div>
+
+            <div class="col-lg-4 text-lg-end reveal">
+
+                <a href="#contact" class="btn-gold">
+                    REQUEST A QUOTE
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="section" id="contact">
+
+    <div class="container">
+
+        <div class="row g-5">
+
+            <div class="col-lg-5 reveal">
+
+                <div class="eyebrow">CONTACT US</div>
+
+                <h2 class="section-title">
+                    LET'S DISCUSS YOUR REQUIREMENTS
+                </h2>
+
+                <p class="section-subtitle">
+                    Contact our team for enquiries, quotations and
+                    information about our security and project services.
+                </p>
+
+                <div class="contact-info">
+                    <i class="bi bi-telephone"></i>
+
+                    <div>
+                        <h4>Phone</h4>
+                        <p>0822606562</p>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <i class="bi bi-envelope"></i>
+
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@kksecurityandprojects.co.za</p>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <i class="bi bi-geo-alt"></i>
+
+                    <div>
+                        <h4>Location</h4>
+                        <p>130 Thabo Mbeki Street Polokwane, 0699</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-7 reveal">
+
+                <div class="contact-card">
+
+                    <h3 class="mb-4">SEND US AN ENQUIRY</h3>
+
+                    <form id="contactForm">
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <input
+                                    class="form-control"
+                                    type="text"
+                                    name="name"
+                                    placeholder="Full name"
+                                    required
+                                    maxlength="100">
+                            </div>
+
+                            <div class="col-md-6">
+                                <input
+                                    class="form-control"
+                                    type="email"
+                                    name="email"
+                                    placeholder="Email address"
+                                    required
+                                    maxlength="150">
+                            </div>
+
+                            <div class="col-md-6">
+                                <input
+                                    class="form-control"
+                                    type="tel"
+                                    name="phone"
+                                    placeholder="Phone number"
+                                    maxlength="30">
+                            </div>
+
+                            <div class="col-md-6">
+                                <select class="form-control" name="service" required>
+                                    <option value="">Select a service</option>
+                                    <option>Security Guarding</option>
+                                    <option>Site Security</option>
+                                    <option>Access Control</option>
+                                    <option>Security Monitoring</option>
+                                    <option>Project Support</option>
+                                    <option>General Projects</option>
+                                    <option>Other Enquiry</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <textarea
+                                    class="form-control"
+                                    name="message"
+                                    rows="5"
+                                    placeholder="Tell us about your requirements..."
+                                    required
+                                    maxlength="3000"></textarea>
+                            </div>
+
+                            <!-- Anti-spam honeypot -->
+                            <div style="position:absolute;left:-9999px"
+                                 aria-hidden="true">
+                                <label>Leave this field empty</label>
+                                <input type="text" name="website"
+                                       tabindex="-1" autocomplete="off">
+                            </div>
+
+                            <div class="col-12">
+                                <button
+                                    type="submit"
+                                    id="submitBtn"
+                                    class="btn-gold w-100">
+
+                                    SEND ENQUIRY
+                                    <i class="bi bi-send ms-2"></i>
+
+                                </button>
+                            </div>
+
+                            <div class="col-12">
+                                <div id="formResponse"
+                                     role="status"
+                                     aria-live="polite"></div>
+                            </div>
+
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="row g-5">
+
+            <div class="col-lg-5">
+
+                <a class="nav-logo" href="#home">
+
+                    <img class="logo-svg" src="pictures/logo.png" alt="">
+
+                    <div class="nav-logo-text">
+                        KK SECURITY & PROJECTS
+                        <!--span>PROTECTION • PROJECTS • TRUST</span-->
+                    </div>
+
+                </a>
+
+                <p class="mt-3">
+                    Professional security and project solutions focused
+                    on reliability, accountability and quality
+                    service delivery.
+                </p>
+
+            </div>
+
+            <div class="col-6 col-lg-3">
+
+                <h4>QUICK LINKS</h4>
+
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Our Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <div class="col-6 col-lg-4">
+
+                <h4>OUR SERVICES</h4>
+
+                <a href="#services">Security Guarding</a>
+                <a href="#services">Site Security</a>
+                <a href="#services">Access Control</a>
+                <a href="#services">Security Monitoring</a>
+                <a href="#services">Project Support</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom d-flex flex-wrap justify-content-between gap-2">
+
+            <span>
+                © <span id="year"></span>
+                KK Security & Projects. All rights reserved.
+            </span>
+
+            <span>
+                Professionalism • Integrity • Reliability
+            </span>
+
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+// Current year
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+// Navbar scroll effect
+const navbar = document.getElementById("mainNavbar");
+
+window.addEventListener("scroll", function() {
+    navbar.classList.toggle("scrolled", window.scrollY > 50);
+});
+
+
+// Close mobile navigation after selecting a link
+document.querySelectorAll(".navbar-nav .nav-link, .navbar-nav .btn-gold")
+.forEach(link => {
+    link.addEventListener("click", () => {
+        const menu = document.getElementById("mainNav");
+        const bsCollapse = bootstrap.Collapse.getInstance(menu);
+
+        if (bsCollapse) {
+            bsCollapse.hide();
+        }
+    });
+});
+
+
+// Scroll reveal animations
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+
+// Contact form submission
+const form = document.getElementById("contactForm");
+const responseBox = document.getElementById("formResponse");
+const submitBtn = document.getElementById("submitBtn");
+
+form.addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "SENDING...";
+    responseBox.textContent = "";
+
+    try {
+
+        const response = await fetch("send-enquiry.php", {
+            method: "POST",
+            body: new FormData(form),
+            headers: {
+                "Accept": "application/json"
+            }
+        });
+
+        const result = await response.json();
+
+        if (!response.ok || !result.success) {
+            throw new Error(
+                result.message || "Your enquiry could not be sent."
+            );
+        }
+
+        responseBox.className = "alert alert-success mt-3";
+        responseBox.textContent = result.message;
+
+        form.reset();
+
+    } catch (error) {
+
+        responseBox.className = "alert alert-danger mt-3";
+        responseBox.textContent =
+            error.message || "Something went wrong. Please try again.";
+
+    } finally {
+
+        submitBtn.disabled = false;
+
+        submitBtn.innerHTML =
+            'SEND ENQUIRY <i class="bi bi-send ms-2"></i>';
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
